@@ -595,3 +595,8 @@ h2{letter-spacing:-.015em}
   .phead-m{position:absolute;right:16px;bottom:-92px;width:92px;z-index:2}
 }
 @media(max-width:600px){.phead-m{bottom:-68px}}
+/* v2.3: bubble anchored top-right, chip below it on the left, so they never meet at any width */
+.m-bubble{left:auto;right:-2%;translate:none;transform-origin:25% 100%}
+.m-bubble::after{left:22%}
+.h-chip.c2{top:20%}
+@media(max-width:520px){.m-bubble{left:50%;right:auto;translate:-50% 0;transform-origin:50% 100%}.m-bubble::after{left:46%}}
